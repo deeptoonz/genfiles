@@ -1,0 +1,4 @@
+yt-reports/client_secret.json
+yt-reports/token.pickle
+yt-reports/secrets/
+.DS_Store
